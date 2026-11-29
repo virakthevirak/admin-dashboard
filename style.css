@@ -132,11 +132,11 @@ body {
 }
 
 .search-input {
-    width: 300px;
+    width: 500px;
     font-size: 26px;
     border-radius: 12px;
     border: 0px black solid;
-    background-color: rgb(189, 189, 189);
+    background-color: rgba(189, 189, 189, 0.448);
 }
 .greet {
     font-size: 14px;
@@ -156,7 +156,7 @@ body {
 }
 
 button {
-    background-color: blue;
+    background: rgb(69, 69, 198);
     color: white;
     height: fit-content;
     font: bold;
